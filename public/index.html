@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de endereço</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <div class="icone">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div>
+        <h1>Consulta de endereço</h1>
+        <p>Digite um CEP e veja os dados do endereço.</p>
+      </div>
+    </header>
+
+    <label for="cep">CEP</label>
+    <div class="linha">
+      <input type="text" id="cep" placeholder="00000-000" inputmode="numeric" maxlength="9" autocomplete="off" autofocus>
+      <button id="btnConsultar" type="button">
+        <span class="spinner" aria-hidden="true"></span>
+        <span class="texto">Consultar</span>
+      </button>
+    </div>
+
+    <div id="mensagem" role="status" aria-live="polite"></div>
+
+    <section id="resultado" hidden>
+      <div class="campo largo"><span>Logradouro</span><strong id="logradouro"></strong></div>
+      <div class="campo largo"><span>Bairro</span><strong id="bairro"></strong></div>
+      <div class="campo"><span>Cidade</span><strong id="cidade"></strong></div>
+      <div class="campo"><span>Estado</span><strong id="estado"></strong></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
